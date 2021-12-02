@@ -1,0 +1,10 @@
+Welcome to the natural-language wiki!
+
+This project aims to improve easiness of expression in different languages.
+
+Development is targeted on language schema and input tool.
+Letting you talk with others through your device like how you speak naturally, would also be helpful to lower the barrier of learning new languages.
+
+2021-12-02
+Currently under alpha process.
+Will be released to public in beta phase.
