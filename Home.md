@@ -6,6 +6,9 @@ Development is targeted on language schema and input tool.
 Letting you talk with others through your device like how you speak naturally, would also be helpful to lower the barrier of learning new languages.
 
 
+2022-02-22
+vietnamese and cantonese are first 2 languages releasing for beta, includes a version of app sample for android devices
+
 2022-01-02
 vietnamese, cantonese, mandarin, japanese, korean are included in bata plan
 
