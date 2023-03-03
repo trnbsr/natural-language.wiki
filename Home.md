@@ -5,6 +5,8 @@ This project aims to improve easiness of expression in different languages.
 Development is targeted on language schema and input tool.
 Letting you talk with others through your device like how you speak naturally, would also be helpful to lower the barrier of learning new languages.
 
+2023-03-03
+releasing for korean
 
 2023-02-02
 releasing for mandarin and japanese
